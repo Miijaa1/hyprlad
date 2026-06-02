@@ -1,0 +1,8 @@
+/* HOME 1 · JINX — цусан улаан сар */
+@define-color bg      rgba(20, 9, 11, 0.78);
+@define-color bg-alt  rgba(40, 20, 23, 0.92);
+@define-color fg      #f2d9d9;
+@define-color muted   #8a5f64;
+@define-color border  rgba(224, 57, 75, 0.45);
+@define-color accent  #e0394b;
+@define-color accent2 #ff5c6c;

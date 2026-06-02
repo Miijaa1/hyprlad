@@ -1,0 +1,6 @@
+/* ИДЭВХТЭЙ өнгö (default = Jinx). theme-switch.sh дарж бичнэ. */
+@define-color bg      rgba(20, 9, 11, 0.96);
+@define-color bg-alt  rgba(40, 20, 23, 1.0);
+@define-color fg      #f2d9d9;
+@define-color accent  #e0394b;
+@define-color accent2 #ff5c6c;

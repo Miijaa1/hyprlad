@@ -1,0 +1,121 @@
+/* ── Waybar ерөнхий загвар ──────────────────────────────────────
+   Өнгийг colors.css-ээс авна (home солих бүрд theme-switch солино). */
+@import "colors.css";
+
+* {
+    font-family: "JetBrainsMono Nerd Font", "Symbols Nerd Font", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+    color: @fg;
+}
+
+/* Модуль бүлгийн background — нэг "шил" мэт */
+.modules-left,
+.modules-center,
+.modules-right {
+    background: @bg;
+    border: 1px solid @border;
+    border-radius: 14px;
+    padding: 0 6px;
+}
+
+/* Энгийн модулиуд */
+#custom-apps,
+#custom-power,
+#custom-home,
+#workspaces,
+#window,
+#clock,
+#pulseaudio,
+#bluetooth,
+#network,
+#cpu,
+#memory,
+#battery,
+#tray {
+    padding: 2px 12px;
+    margin: 4px 2px;
+    color: @fg;
+}
+
+/* App menu товч (зүүн) */
+#custom-apps {
+    color: @accent;
+    font-size: 18px;
+    padding: 2px 14px;
+}
+#custom-apps:hover { color: @accent2; }
+
+/* Power товч (баруун) */
+#custom-power {
+    color: #ff5555;
+    font-size: 16px;
+    padding: 2px 14px;
+}
+#custom-power:hover { color: #ff8888; }
+
+/* Home индикатор — онцолсон */
+#custom-home {
+    background: linear-gradient(135deg, @accent, @accent2);
+    color: @bg;
+    font-weight: 800;
+    border-radius: 10px;
+    padding: 2px 14px;
+    margin: 4px;
+}
+
+/* Workspaces */
+#workspaces button {
+    padding: 0 8px;
+    margin: 4px 2px;
+    color: @muted;
+    background: transparent;
+    border-radius: 9px;
+    transition: all 0.2s ease;
+}
+#workspaces button.active {
+    color: @bg;
+    background: @accent;
+    box-shadow: 0 0 10px @accent;
+}
+#workspaces button:hover {
+    color: @fg;
+    background: @bg-alt;
+    box-shadow: none;
+}
+
+#window {
+    color: @muted;
+    font-weight: 500;
+}
+
+/* Цаг — accent өнгөтэй */
+#clock {
+    color: @accent2;
+    font-weight: 800;
+    font-size: 14px;
+}
+
+/* Баруун талын модулиуд бага зэрэг өнгөтэй */
+#pulseaudio { color: @accent; }
+#bluetooth  { color: @accent2; }
+#network    { color: @accent; }
+#cpu        { color: @accent2; }
+#memory     { color: @accent; }
+#battery    { color: @fg; }
+
+#battery.warning  { color: #ffb454; }
+#battery.critical { color: #ff5555; }
+#battery.charging { color: #6ad36a; }
+
+#tray menu {
+    background: @bg;
+    color: @fg;
+}

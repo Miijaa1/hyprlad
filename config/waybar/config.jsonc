@@ -1,0 +1,114 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 38,
+    "margin-top": 8,
+    "margin-left": 12,
+    "margin-right": 12,
+    "spacing": 6,
+
+    "modules-left": ["custom/apps", "custom/home", "hyprland/workspaces", "hyprland/window"],
+    "modules-center": ["clock"],
+    "modules-right": ["tray", "pulseaudio", "bluetooth", "network", "cpu", "memory", "battery", "custom/power"],
+
+    // ── Application menu (програмын цэс) — дармагц wofi нээнэ ────
+    "custom/apps": {
+        "format": "󰀻",
+        "on-click": "wofi --show drun",
+        "tooltip-format": "Програмын цэс"
+    },
+
+    // ── Power menu (унтраах/гарах цэс) ──────────────────────────
+    "custom/power": {
+        "format": "⏻",
+        "on-click": "~/.config/hypr/scripts/powermenu.sh",
+        "tooltip-format": "Цахилгаан цэс"
+    },
+
+    // ── Home индикатор — дармагц дараагийн home руу ──────────────
+    "custom/home": {
+        "format": "󰋜 {}",
+        "exec": "cat ~/.config/hypr/.current-home 2>/dev/null | sed 's/.*/\\u&/'",
+        "interval": 2,
+        "on-click": "~/.config/hypr/scripts/theme-switch.sh next",
+        "on-click-right": "~/.config/hypr/scripts/theme-switch.sh prev",
+        "tooltip-format": "Зүүн товших: дараагийн home\nБаруун товших: өмнөх home"
+    },
+
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "on-click": "activate",
+        "format-icons": {
+            "1": "1", "2": "2", "3": "3", "4": "4", "5": "5",
+            "6": "6", "7": "7", "8": "8", "9": "9", "10": "10",
+            "active": "",
+            "default": ""
+        },
+        "persistent-workspaces": { "*": 5 }
+    },
+
+    "hyprland/window": {
+        "format": "{title}",
+        "max-length": 50,
+        "separate-outputs": true
+    },
+
+    "clock": {
+        "format": "{:%H:%M}",
+        "format-alt": "{:%a, %b %d}",
+        "tooltip-format": "<tt><small>{calendar}</small></tt>",
+        "calendar": {
+            "mode": "month",
+            "format": {
+                "today": "<span color='#ffffff'><b>{}</b></span>"
+            }
+        }
+    },
+
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-muted": "󰖁 0%",
+        "format-icons": { "default": ["󰕿", "󰖀", "󰕾"] },
+        "on-click": "pavucontrol",
+        "scroll-step": 5
+    },
+
+    "bluetooth": {
+        "format": "󰂯",
+        "format-disabled": "󰂲",
+        "format-connected": "󰂱 {num_connections}",
+        "on-click": "blueman-manager",
+        "tooltip-format": "{controller_alias}\t{controller_address}"
+    },
+
+    "network": {
+        "format-wifi": "󰤨 {signalStrength}%",
+        "format-ethernet": "󰈀",
+        "format-disconnected": "󰤭",
+        "tooltip-format-wifi": "{essid} ({signalStrength}%)",
+        "on-click": "nm-connection-editor"
+    },
+
+    "cpu": {
+        "format": "󰍛 {usage}%",
+        "interval": 3
+    },
+
+    "memory": {
+        "format": "󰾆 {percentage}%",
+        "interval": 3
+    },
+
+    "battery": {
+        "states": { "warning": 30, "critical": 15 },
+        "format": "{icon} {capacity}%",
+        "format-charging": "󰂄 {capacity}%",
+        "format-plugged": "󰚥 {capacity}%",
+        "format-icons": ["󰁺", "󰁻", "󰁽", "󰁿", "󰂁", "󰂂", "󰁹"]
+    },
+
+    "tray": {
+        "icon-size": 16,
+        "spacing": 8
+    }
+}

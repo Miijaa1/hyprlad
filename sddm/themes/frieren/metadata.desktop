@@ -1,0 +1,12 @@
+[SddmGreeterTheme]
+Name=Frieren
+Description=Frieren mimic login — clock left, password right
+Author=miija
+License=MIT
+Type=image
+Version=1.0
+Screenshot=preview.png
+MainScript=Main.qml
+ConfigFile=theme.conf
+TranslationsDirectory=
+QtVersion=5

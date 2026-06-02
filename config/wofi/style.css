@@ -1,0 +1,56 @@
+/* ── Wofi launcher загвар ───────────────────────────────────────
+   Өнгийг colors.css-ээс (home солих бүрд theme-switch солино). */
+@import "colors.css";
+
+* {
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 14px;
+}
+
+window {
+    background-color: @bg;
+    border: 2px solid @accent;
+    border-radius: 18px;
+}
+
+#outer-box {
+    margin: 18px;
+}
+
+#input {
+    margin-bottom: 14px;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 12px;
+    background-color: @bg-alt;
+    color: @fg;
+    caret-color: @accent;
+}
+#input image { color: @accent; }
+
+#scroll { margin: 0; }
+
+#inner-box { margin: 2px; }
+
+#text {
+    color: @fg;
+    margin: 0 8px;
+}
+
+#entry {
+    padding: 9px 12px;
+    margin: 2px 0;
+    border-radius: 12px;
+}
+
+#entry:selected {
+    background: linear-gradient(135deg, @accent, @accent2);
+}
+#entry:selected #text {
+    color: @bg;
+    font-weight: 700;
+}
+
+#entry image {
+    margin-right: 10px;
+}

@@ -1,0 +1,8 @@
+/* HOME 3 · KURISU — хотын шөнө */
+@define-color bg      rgba(22, 13, 26, 0.80);
+@define-color bg-alt  rgba(36, 20, 48, 0.92);
+@define-color fg      #f4e7d8;
+@define-color muted   #7a5c8c;
+@define-color border  rgba(168, 92, 255, 0.42);
+@define-color accent  #a85cff;
+@define-color accent2 #ff7a3d;

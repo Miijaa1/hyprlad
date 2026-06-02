@@ -1,0 +1,8 @@
+/* HOME 2 · SPACE — сансар */
+@define-color bg      rgba(10, 14, 26, 0.78);
+@define-color bg-alt  rgba(18, 26, 46, 0.92);
+@define-color fg      #e6edf7;
+@define-color muted   #5a6b8c;
+@define-color border  rgba(95, 211, 255, 0.40);
+@define-color accent  #5fd3ff;
+@define-color accent2 #ff5fa2;

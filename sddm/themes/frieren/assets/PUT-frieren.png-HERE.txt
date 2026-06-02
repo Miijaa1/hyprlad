@@ -1,0 +1,7 @@
+Энд "frieren.png" зургийг (авдар дотроос харж буй Frieren — 3 дахь зураг)
+хуулж тавь. Файлын нэр ЯГ "frieren.png" байх ёстой.
+
+Зам:  /usr/share/sddm/themes/frieren/assets/frieren.png
+
+(install.sh скрипт ~/Pictures/wallpapers/frieren.png-ийг эндээс автоматаар
+ хуулж өгнө — гэхдээ гараар хийж байгаа бол энд тавь.)

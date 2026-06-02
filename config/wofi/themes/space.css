@@ -1,0 +1,6 @@
+/* HOME 2 · SPACE */
+@define-color bg      rgba(10, 14, 26, 0.96);
+@define-color bg-alt  rgba(18, 26, 46, 1.0);
+@define-color fg      #e6edf7;
+@define-color accent  #5fd3ff;
+@define-color accent2 #ff5fa2;
